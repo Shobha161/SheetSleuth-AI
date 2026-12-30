@@ -1,0 +1,13 @@
+order_id,product,quantity,unit_price,total
+1001,Notebook,10,50,500
+1002,Pen,25,10,250
+1003,Notebook,12,50,600
+1004,Pen,30,10,300
+1005,Stapler,5,120,600
+1006,Notebook,11,50,550
+1007,Pen,28,10,280
+1008,Stapler,6,120,720
+1009,Notebook,9,50,450
+1010,Pen,26,10,260
+1011,Notebook,500,50,25000
+1012,Stapler,4,120,480

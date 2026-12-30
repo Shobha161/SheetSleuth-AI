@@ -1,0 +1,9 @@
+order_id,customer,region,quantity,unit_price,total
+2001,Asha,North,10,50,500
+2002,Ravi,South,25,10,250
+2003,Meena,East,,50,600
+2004,Asha,North,30,10,300
+2005,Kiran,,5,120,600
+2005,Kiran,,5,120,600
+2006,Ravi,South,11,50,
+2007,Meena,East,28,10,280
